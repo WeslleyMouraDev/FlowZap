@@ -1,0 +1,1902 @@
+{
+  "D:\\Projetos\\FlowZapPro\\components.json": {
+    "mtime": 1783014369.0822253,
+    "ast_hash": "519f93133ded707d8847caceca85dbac",
+    "semantic_hash": "519f93133ded707d8847caceca85dbac"
+  },
+  "D:\\Projetos\\FlowZapPro\\eslint.config.mjs": {
+    "mtime": 1783014369.0832243,
+    "ast_hash": "392a96d4822072036d35df88861e045e",
+    "semantic_hash": "392a96d4822072036d35df88861e045e"
+  },
+  "D:\\Projetos\\FlowZapPro\\next.config.ts": {
+    "mtime": 1783014369.0832243,
+    "ast_hash": "b8ccd2e62fc33fcf7fe8940ead0bf24e",
+    "semantic_hash": "b8ccd2e62fc33fcf7fe8940ead0bf24e"
+  },
+  "D:\\Projetos\\FlowZapPro\\package.json": {
+    "mtime": 1783014369.0862231,
+    "ast_hash": "c89c405ea0f2e1653e5acdd47dbc60dd",
+    "semantic_hash": "c89c405ea0f2e1653e5acdd47dbc60dd"
+  },
+  "D:\\Projetos\\FlowZapPro\\postcss.config.mjs": {
+    "mtime": 1783014369.0862231,
+    "ast_hash": "481fac0fdecd70e1821cc30b86030c1a",
+    "semantic_hash": "481fac0fdecd70e1821cc30b86030c1a"
+  },
+  "D:\\Projetos\\FlowZapPro\\public\\opus\\encoderWorker.min.js": {
+    "mtime": 1783014369.090221,
+    "ast_hash": "5047149bf22711631807ceb5d0383f74",
+    "semantic_hash": "5047149bf22711631807ceb5d0383f74"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(auth)\\forgot-password\\page.tsx": {
+    "mtime": 1783014369.0917413,
+    "ast_hash": "404736f9e778235bb7b61e770465aa22",
+    "semantic_hash": "404736f9e778235bb7b61e770465aa22"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(auth)\\layout.tsx": {
+    "mtime": 1783014369.0917413,
+    "ast_hash": "8726034aa9f2e8971de8d0f0f2dd82be",
+    "semantic_hash": "8726034aa9f2e8971de8d0f0f2dd82be"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(auth)\\login\\page.tsx": {
+    "mtime": 1783014369.09275,
+    "ast_hash": "f76553861f1f48a7a13ce47ec2d8df2c",
+    "semantic_hash": "f76553861f1f48a7a13ce47ec2d8df2c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(auth)\\signup\\page.tsx": {
+    "mtime": 1783014369.09275,
+    "ast_hash": "a760467eb7873acafc45c00a471f647b",
+    "semantic_hash": "a760467eb7873acafc45c00a471f647b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\agents\\page.tsx": {
+    "mtime": 1783014369.0937521,
+    "ast_hash": "cbcef92c4f5704bd6be24e7cc5d91098",
+    "semantic_hash": "cbcef92c4f5704bd6be24e7cc5d91098"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\automations\\[id]\\edit\\page.tsx": {
+    "mtime": 1783014369.0937521,
+    "ast_hash": "29d4fb7398c20505b628abbf61b0c4d6",
+    "semantic_hash": "29d4fb7398c20505b628abbf61b0c4d6"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\automations\\[id]\\logs\\page.tsx": {
+    "mtime": 1783014369.0949335,
+    "ast_hash": "141ac017b4a008aa3ef8a9d1f47cb7f7",
+    "semantic_hash": "141ac017b4a008aa3ef8a9d1f47cb7f7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\automations\\new\\page.tsx": {
+    "mtime": 1783014369.0949335,
+    "ast_hash": "a253fe0bc9061a59d3a10d9fb5585922",
+    "semantic_hash": "a253fe0bc9061a59d3a10d9fb5585922"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\automations\\page.tsx": {
+    "mtime": 1783014369.0949335,
+    "ast_hash": "1d5039403571db651bba35d778357b8e",
+    "semantic_hash": "1d5039403571db651bba35d778357b8e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\broadcasts\\[id]\\page.tsx": {
+    "mtime": 1783014369.095935,
+    "ast_hash": "1067bbbddbf3e9abba1c1183f7505763",
+    "semantic_hash": "1067bbbddbf3e9abba1c1183f7505763"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\broadcasts\\new\\page.tsx": {
+    "mtime": 1783014369.095935,
+    "ast_hash": "4956298273a45be1d28ca0d60b20faec",
+    "semantic_hash": "4956298273a45be1d28ca0d60b20faec"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\broadcasts\\page.tsx": {
+    "mtime": 1783014369.0971215,
+    "ast_hash": "c37f049241c97921b486e323f97ba718",
+    "semantic_hash": "c37f049241c97921b486e323f97ba718"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\contacts\\page.tsx": {
+    "mtime": 1783014369.0971215,
+    "ast_hash": "5772fa16c725c252fe72615b09b0482a",
+    "semantic_hash": "5772fa16c725c252fe72615b09b0482a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\dashboard-shell.tsx": {
+    "mtime": 1783014369.0971215,
+    "ast_hash": "9b3d4de04984164dd1c053f4d0f21991",
+    "semantic_hash": "9b3d4de04984164dd1c053f4d0f21991"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\dashboard\\page.tsx": {
+    "mtime": 1783014369.0981212,
+    "ast_hash": "8b5b458b7fc3a80f9c6d6150fefdde82",
+    "semantic_hash": "8b5b458b7fc3a80f9c6d6150fefdde82"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\flows\\[id]\\page.tsx": {
+    "mtime": 1783014369.0981212,
+    "ast_hash": "f011bc2a0fffe630d2af098265a6e1a9",
+    "semantic_hash": "f011bc2a0fffe630d2af098265a6e1a9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\flows\\[id]\\runs\\page.tsx": {
+    "mtime": 1783014369.0991218,
+    "ast_hash": "c3a75b315b299a33d052c340834b9cf2",
+    "semantic_hash": "c3a75b315b299a33d052c340834b9cf2"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\flows\\page.tsx": {
+    "mtime": 1783014369.0991218,
+    "ast_hash": "5692d10c17cca25dfb9f69a387954789",
+    "semantic_hash": "5692d10c17cca25dfb9f69a387954789"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\inbox\\page.tsx": {
+    "mtime": 1783014369.1001194,
+    "ast_hash": "a6f7888f079fb25ac454fafce69c619e",
+    "semantic_hash": "a6f7888f079fb25ac454fafce69c619e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\layout.tsx": {
+    "mtime": 1783014369.1001194,
+    "ast_hash": "05535f296839a593e1d950b61fe65916",
+    "semantic_hash": "05535f296839a593e1d950b61fe65916"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\notifications\\page.tsx": {
+    "mtime": 1783014369.1001194,
+    "ast_hash": "f32bfe4c063520c7e901fb1887c6f985",
+    "semantic_hash": "f32bfe4c063520c7e901fb1887c6f985"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\pipelines\\page.tsx": {
+    "mtime": 1783014369.1013482,
+    "ast_hash": "4bc9841364fff431c843718905e53999",
+    "semantic_hash": "4bc9841364fff431c843718905e53999"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\(dashboard)\\settings\\page.tsx": {
+    "mtime": 1783014369.1013482,
+    "ast_hash": "8231ce01f0948fb5628f08f7d195084b",
+    "semantic_hash": "8231ce01f0948fb5628f08f7d195084b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\api-keys\\[id]\\route.ts": {
+    "mtime": 1783014369.1023488,
+    "ast_hash": "989d7fd53cdf47ea8307fb5f273365d3",
+    "semantic_hash": "989d7fd53cdf47ea8307fb5f273365d3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\api-keys\\route.ts": {
+    "mtime": 1783014369.1023488,
+    "ast_hash": "868fb80941fd23b55c7935d76909a7a6",
+    "semantic_hash": "868fb80941fd23b55c7935d76909a7a6"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\invitations\\[id]\\route.ts": {
+    "mtime": 1783014369.103352,
+    "ast_hash": "73188fb482c405d42715eade4cbfb4c5",
+    "semantic_hash": "73188fb482c405d42715eade4cbfb4c5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\invitations\\route.ts": {
+    "mtime": 1783014369.103352,
+    "ast_hash": "509a91b9623189549fd87b9749d03bf4",
+    "semantic_hash": "509a91b9623189549fd87b9749d03bf4"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\members\\[userId]\\route.ts": {
+    "mtime": 1783014369.1043484,
+    "ast_hash": "feebdb390dd78af2eb6a7d5b3c7116da",
+    "semantic_hash": "feebdb390dd78af2eb6a7d5b3c7116da"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\members\\route.ts": {
+    "mtime": 1783014369.1043484,
+    "ast_hash": "0a7957b871a86d5b21f03a84d5054d1a",
+    "semantic_hash": "0a7957b871a86d5b21f03a84d5054d1a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\route.ts": {
+    "mtime": 1783014369.1043484,
+    "ast_hash": "dd7d6eff7e2d31ed0f30f03a18c67384",
+    "semantic_hash": "dd7d6eff7e2d31ed0f30f03a18c67384"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\account\\transfer-ownership\\route.ts": {
+    "mtime": 1783014369.1043484,
+    "ast_hash": "48bf62e7add127bef71b7a4d02f081cb",
+    "semantic_hash": "48bf62e7add127bef71b7a4d02f081cb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\ai\\config\\route.ts": {
+    "mtime": 1783014369.1053486,
+    "ast_hash": "7f16dd99f60dd8d79e79340043fffb30",
+    "semantic_hash": "7f16dd99f60dd8d79e79340043fffb30"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\ai\\draft\\route.ts": {
+    "mtime": 1783014369.1053486,
+    "ast_hash": "a596974b8fb421241a12da48442e56b8",
+    "semantic_hash": "a596974b8fb421241a12da48442e56b8"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\ai\\knowledge\\[id]\\route.ts": {
+    "mtime": 1783014369.1063497,
+    "ast_hash": "01ed9583f4fb719fc5043e34891b27f5",
+    "semantic_hash": "01ed9583f4fb719fc5043e34891b27f5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\ai\\knowledge\\reindex\\route.ts": {
+    "mtime": 1783014369.1063497,
+    "ast_hash": "ac418af7cd7924f2a25512cc88578b47",
+    "semantic_hash": "ac418af7cd7924f2a25512cc88578b47"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\ai\\knowledge\\route.ts": {
+    "mtime": 1783014369.1073487,
+    "ast_hash": "b95218883a81dff25e62d5375a8dfbc1",
+    "semantic_hash": "b95218883a81dff25e62d5375a8dfbc1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\ai\\playground\\route.ts": {
+    "mtime": 1783014369.1073487,
+    "ast_hash": "b0f4a6db8d4007ceac85986d1ea066e9",
+    "semantic_hash": "b0f4a6db8d4007ceac85986d1ea066e9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\ai\\test\\route.ts": {
+    "mtime": 1783014369.1073487,
+    "ast_hash": "ba61f4b89fdbe34cf9ee0c749c4bf658",
+    "semantic_hash": "ba61f4b89fdbe34cf9ee0c749c4bf658"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\automations\\[id]\\duplicate\\route.ts": {
+    "mtime": 1783014369.1083496,
+    "ast_hash": "3a9490ce8233ece653eacafed00f53a9",
+    "semantic_hash": "3a9490ce8233ece653eacafed00f53a9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\automations\\[id]\\route.ts": {
+    "mtime": 1783014369.1083496,
+    "ast_hash": "0e6bb2ff558142f8bf1479d738f33faf",
+    "semantic_hash": "0e6bb2ff558142f8bf1479d738f33faf"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\automations\\cron\\route.ts": {
+    "mtime": 1783014369.1083496,
+    "ast_hash": "f4f8bdf6bfec356956233738e83e2dc1",
+    "semantic_hash": "f4f8bdf6bfec356956233738e83e2dc1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\automations\\engine\\route.ts": {
+    "mtime": 1783014369.1093516,
+    "ast_hash": "c70db226e9f754f86f9065583b6e9079",
+    "semantic_hash": "c70db226e9f754f86f9065583b6e9079"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\automations\\route.ts": {
+    "mtime": 1783014369.1093516,
+    "ast_hash": "862301503280dee95f32bff7a3f4e8c3",
+    "semantic_hash": "862301503280dee95f32bff7a3f4e8c3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\flows\\[id]\\activate\\route.ts": {
+    "mtime": 1783014369.1103508,
+    "ast_hash": "601e70a007216c40151cb4faba83ce4a",
+    "semantic_hash": "601e70a007216c40151cb4faba83ce4a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\flows\\[id]\\route.ts": {
+    "mtime": 1783014369.1103508,
+    "ast_hash": "6978abcb657419a1501c64189c602704",
+    "semantic_hash": "6978abcb657419a1501c64189c602704"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\flows\\[id]\\runs\\route.ts": {
+    "mtime": 1783014369.1103508,
+    "ast_hash": "306ae3e1f094baff52ccf037837aacfa",
+    "semantic_hash": "306ae3e1f094baff52ccf037837aacfa"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\flows\\cron\\route.ts": {
+    "mtime": 1783014369.1114163,
+    "ast_hash": "dfe93d79cee0d86ceed2bc911495e29c",
+    "semantic_hash": "dfe93d79cee0d86ceed2bc911495e29c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\flows\\route.ts": {
+    "mtime": 1783014369.1114163,
+    "ast_hash": "42ac0fba62770974d24aa47da95b5246",
+    "semantic_hash": "42ac0fba62770974d24aa47da95b5246"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\flows\\templates\\route.ts": {
+    "mtime": 1783014369.1114163,
+    "ast_hash": "ad9ae830eb1d5c06a4979942dbe28e94",
+    "semantic_hash": "ad9ae830eb1d5c06a4979942dbe28e94"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\invitations\\[token]\\peek\\route.ts": {
+    "mtime": 1783014369.1124158,
+    "ast_hash": "cfe5570e5ac42374cfaa5f6a5069708a",
+    "semantic_hash": "cfe5570e5ac42374cfaa5f6a5069708a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\invitations\\[token]\\redeem\\route.ts": {
+    "mtime": 1783014369.1134105,
+    "ast_hash": "e56e7c754ac116fb9333acad31ece1ee",
+    "semantic_hash": "e56e7c754ac116fb9333acad31ece1ee"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\broadcasts\\[id]\\route.ts": {
+    "mtime": 1783014369.1134105,
+    "ast_hash": "0b6b68cae2fd23e5f993e42540708714",
+    "semantic_hash": "0b6b68cae2fd23e5f993e42540708714"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\broadcasts\\route.ts": {
+    "mtime": 1783014369.1144106,
+    "ast_hash": "063d9fba587f2758acaf1ed2c7cca93e",
+    "semantic_hash": "063d9fba587f2758acaf1ed2c7cca93e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\contacts\\[id]\\route.ts": {
+    "mtime": 1783014369.115419,
+    "ast_hash": "6b409e746b35624f3a531bcce4604b46",
+    "semantic_hash": "6b409e746b35624f3a531bcce4604b46"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\contacts\\route.ts": {
+    "mtime": 1783014369.115419,
+    "ast_hash": "c7c3fe9cb076b33ef317a3f20c4a22cb",
+    "semantic_hash": "c7c3fe9cb076b33ef317a3f20c4a22cb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\conversations\\[id]\\messages\\route.ts": {
+    "mtime": 1783014369.116414,
+    "ast_hash": "62fc1c947a61ab4e06ec5d9ddeae6ecd",
+    "semantic_hash": "62fc1c947a61ab4e06ec5d9ddeae6ecd"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\conversations\\[id]\\route.ts": {
+    "mtime": 1783014369.1174462,
+    "ast_hash": "9588feb8113e89666042253130dca1ca",
+    "semantic_hash": "9588feb8113e89666042253130dca1ca"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\conversations\\route.ts": {
+    "mtime": 1783014369.1174462,
+    "ast_hash": "56798708c7cddf1196eb7762e0750cb9",
+    "semantic_hash": "56798708c7cddf1196eb7762e0750cb9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\me\\route.ts": {
+    "mtime": 1783014369.1184392,
+    "ast_hash": "7f160eb8a56b9ad23db1434a4150edf5",
+    "semantic_hash": "7f160eb8a56b9ad23db1434a4150edf5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\messages\\route.ts": {
+    "mtime": 1783014369.1184392,
+    "ast_hash": "f73d473aded28863f2f8966af3f5e8dd",
+    "semantic_hash": "f73d473aded28863f2f8966af3f5e8dd"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\webhooks\\[id]\\route.ts": {
+    "mtime": 1783014369.1194365,
+    "ast_hash": "7812ce1cd63b1fcdf8b87c45d3590119",
+    "semantic_hash": "7812ce1cd63b1fcdf8b87c45d3590119"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\v1\\webhooks\\route.ts": {
+    "mtime": 1783014369.1194365,
+    "ast_hash": "14d4aeb26e68671c48daca82fb7e6bd1",
+    "semantic_hash": "14d4aeb26e68671c48daca82fb7e6bd1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\broadcast\\route.ts": {
+    "mtime": 1783014369.1194365,
+    "ast_hash": "a0ef0fe03f6258c33ebb4a880d5ec242",
+    "semantic_hash": "a0ef0fe03f6258c33ebb4a880d5ec242"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\config\\route.ts": {
+    "mtime": 1783014369.1204376,
+    "ast_hash": "0e1a25a665f2a1c849a975eab5e88542",
+    "semantic_hash": "0e1a25a665f2a1c849a975eab5e88542"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\config\\verify-registration\\route.ts": {
+    "mtime": 1783014369.1204376,
+    "ast_hash": "57dd789192e700cc5edc2a4ccb5d5b0f",
+    "semantic_hash": "57dd789192e700cc5edc2a4ccb5d5b0f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\media\\[mediaId]\\route.ts": {
+    "mtime": 1783014369.122555,
+    "ast_hash": "9703632d955e830f156878ce002f8371",
+    "semantic_hash": "9703632d955e830f156878ce002f8371"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\react\\route.ts": {
+    "mtime": 1783014369.1235592,
+    "ast_hash": "c895c5cd6c864aa791a603ad3b6d27eb",
+    "semantic_hash": "c895c5cd6c864aa791a603ad3b6d27eb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\send\\route.test.ts": {
+    "mtime": 1783014369.1235592,
+    "ast_hash": "469888e8babe6df5489af720d2a3cadf",
+    "semantic_hash": "469888e8babe6df5489af720d2a3cadf"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\send\\route.ts": {
+    "mtime": 1783014369.1235592,
+    "ast_hash": "c05f5aba188bde7e4fbbf909be3c6382",
+    "semantic_hash": "c05f5aba188bde7e4fbbf909be3c6382"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\templates\\[id]\\route.ts": {
+    "mtime": 1783014369.1245625,
+    "ast_hash": "a5aeb39765e288efbfc159fdb2748931",
+    "semantic_hash": "a5aeb39765e288efbfc159fdb2748931"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\templates\\submit\\route.ts": {
+    "mtime": 1783014369.1245625,
+    "ast_hash": "6e5dd9f32cc18112ee22e4cde305f0c9",
+    "semantic_hash": "6e5dd9f32cc18112ee22e4cde305f0c9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\templates\\sync\\route.ts": {
+    "mtime": 1783014369.125561,
+    "ast_hash": "be08f20a343eae7b7e6c068cb305b451",
+    "semantic_hash": "be08f20a343eae7b7e6c068cb305b451"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\api\\whatsapp\\webhook\\route.ts": {
+    "mtime": 1783014369.125561,
+    "ast_hash": "c342b58a124a594dc782cf70d7d12f13",
+    "semantic_hash": "c342b58a124a594dc782cf70d7d12f13"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\icon.tsx": {
+    "mtime": 1783014369.126557,
+    "ast_hash": "50786334cdfdaff2a2a8c84dbd7c38ce",
+    "semantic_hash": "50786334cdfdaff2a2a8c84dbd7c38ce"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\join\\[token]\\page.tsx": {
+    "mtime": 1783014369.126557,
+    "ast_hash": "e67410bfdfc3c786de15c36de9187ed2",
+    "semantic_hash": "e67410bfdfc3c786de15c36de9187ed2"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\join\\layout.tsx": {
+    "mtime": 1783014369.126557,
+    "ast_hash": "717d9bea2ab3b29bbf10beda5c69002e",
+    "semantic_hash": "717d9bea2ab3b29bbf10beda5c69002e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\layout.tsx": {
+    "mtime": 1783014369.1275609,
+    "ast_hash": "55cc415ca49cb42d50e70419f88cfa88",
+    "semantic_hash": "55cc415ca49cb42d50e70419f88cfa88"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\app\\page.tsx": {
+    "mtime": 1783014369.1275609,
+    "ast_hash": "e58409de68a63fa82d2428310b8e5197",
+    "semantic_hash": "e58409de68a63fa82d2428310b8e5197"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\agents\\ai-playground.tsx": {
+    "mtime": 1783014369.1285584,
+    "ast_hash": "bef217a2d21911aa6664783b9592b88f",
+    "semantic_hash": "bef217a2d21911aa6664783b9592b88f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\auth\\require-role.tsx": {
+    "mtime": 1783014369.1285584,
+    "ast_hash": "869286483ad5730c47eadd4edea6f6eb",
+    "semantic_hash": "869286483ad5730c47eadd4edea6f6eb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\automations\\automation-builder.tsx": {
+    "mtime": 1783014369.1285584,
+    "ast_hash": "6ed81a4a1eb111107ebc46c654fb46e9",
+    "semantic_hash": "6ed81a4a1eb111107ebc46c654fb46e9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\broadcasts\\step1-choose-template.tsx": {
+    "mtime": 1783014369.1295605,
+    "ast_hash": "209b26a103fa0f666e1473b14660f606",
+    "semantic_hash": "209b26a103fa0f666e1473b14660f606"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\broadcasts\\step2-select-audience.tsx": {
+    "mtime": 1783014369.1295605,
+    "ast_hash": "80d59fb06600786847931d00d6285599",
+    "semantic_hash": "80d59fb06600786847931d00d6285599"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\broadcasts\\step3-personalize.tsx": {
+    "mtime": 1783014369.1305578,
+    "ast_hash": "f8098f0a38f1195621127a0e93bbf584",
+    "semantic_hash": "f8098f0a38f1195621127a0e93bbf584"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\broadcasts\\step4-schedule-send.tsx": {
+    "mtime": 1783014369.1305578,
+    "ast_hash": "0722ac8291f22b6700d0f4f46555750d",
+    "semantic_hash": "0722ac8291f22b6700d0f4f46555750d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\contacts\\contact-detail-view.tsx": {
+    "mtime": 1783014369.1310692,
+    "ast_hash": "41197a5efac73997942aaebf7ba8472c",
+    "semantic_hash": "41197a5efac73997942aaebf7ba8472c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\contacts\\contact-form.tsx": {
+    "mtime": 1783014369.1310692,
+    "ast_hash": "d5decbf2023f708eaca2288d348987dd",
+    "semantic_hash": "d5decbf2023f708eaca2288d348987dd"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\contacts\\custom-fields-manager.tsx": {
+    "mtime": 1783014369.1310692,
+    "ast_hash": "cd2605d8c7c1814a857fa704c057402a",
+    "semantic_hash": "cd2605d8c7c1814a857fa704c057402a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\contacts\\import-modal.tsx": {
+    "mtime": 1783014369.1320837,
+    "ast_hash": "533da11aa5b82804bddfabce3849b0e3",
+    "semantic_hash": "533da11aa5b82804bddfabce3849b0e3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\activity-feed.tsx": {
+    "mtime": 1783014369.1320837,
+    "ast_hash": "278321f08b25ac624955342884b419ad",
+    "semantic_hash": "278321f08b25ac624955342884b419ad"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\conversations-chart.tsx": {
+    "mtime": 1783014369.1320837,
+    "ast_hash": "f610f93528c2a866f4009c8de69e7621",
+    "semantic_hash": "f610f93528c2a866f4009c8de69e7621"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\empty-state.tsx": {
+    "mtime": 1783014369.1320837,
+    "ast_hash": "7904fd288f2b1d57e8c681b53ed4a669",
+    "semantic_hash": "7904fd288f2b1d57e8c681b53ed4a669"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\metric-card.tsx": {
+    "mtime": 1783014369.1330993,
+    "ast_hash": "07df251abea00edd18dfc9767aaeac5a",
+    "semantic_hash": "07df251abea00edd18dfc9767aaeac5a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\pipeline-donut.tsx": {
+    "mtime": 1783014369.1330993,
+    "ast_hash": "d11eb2664f2195d65680d8c3b8b7459a",
+    "semantic_hash": "d11eb2664f2195d65680d8c3b8b7459a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\quick-actions.tsx": {
+    "mtime": 1783014369.1330993,
+    "ast_hash": "2934e8b3a42e3f9874434d1db0d59f0a",
+    "semantic_hash": "2934e8b3a42e3f9874434d1db0d59f0a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\response-time-chart.tsx": {
+    "mtime": 1783014369.134094,
+    "ast_hash": "0e7b01a4aeef9573c38954d5b98029ad",
+    "semantic_hash": "0e7b01a4aeef9573c38954d5b98029ad"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\dashboard\\skeleton.tsx": {
+    "mtime": 1783014369.134094,
+    "ast_hash": "2fd93b473da0009ef1304f57f5fd5b12",
+    "semantic_hash": "2fd93b473da0009ef1304f57f5fd5b12"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\flow-builder.tsx": {
+    "mtime": 1783014369.134094,
+    "ast_hash": "d14574c5a96230347faaa8abf0ed075c",
+    "semantic_hash": "d14574c5a96230347faaa8abf0ed075c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\flow-canvas.tsx": {
+    "mtime": 1783014369.135095,
+    "ast_hash": "5a8ad9414f8f7942b737dda5fcd7649e",
+    "semantic_hash": "5a8ad9414f8f7942b737dda5fcd7649e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\flow-editor-shell.tsx": {
+    "mtime": 1783014369.135095,
+    "ast_hash": "13641217dfcf8a3d03b10712231fdd7c",
+    "semantic_hash": "13641217dfcf8a3d03b10712231fdd7c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\flow-editor-state.test.ts": {
+    "mtime": 1783014369.135095,
+    "ast_hash": "2293ce3e619d6e3a544858aafd65c395",
+    "semantic_hash": "2293ce3e619d6e3a544858aafd65c395"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\flow-editor-state.tsx": {
+    "mtime": 1783014369.135095,
+    "ast_hash": "b7e97693b3f3f15d9de73942f98b78b7",
+    "semantic_hash": "b7e97693b3f3f15d9de73942f98b78b7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\forms\\fields.tsx": {
+    "mtime": 1783014369.1360981,
+    "ast_hash": "05c20329ee6afb28046cf38470ba8489",
+    "semantic_hash": "05c20329ee6afb28046cf38470ba8489"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\forms\\node-config-form.tsx": {
+    "mtime": 1783014369.1360981,
+    "ast_hash": "8c495e90769d76ed6eb83afe968bea1d",
+    "semantic_hash": "8c495e90769d76ed6eb83afe968bea1d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\header.tsx": {
+    "mtime": 1783014369.137098,
+    "ast_hash": "455448aea6f619a1b50c961b3b44606b",
+    "semantic_hash": "455448aea6f619a1b50c961b3b44606b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\shared.test.ts": {
+    "mtime": 1783014369.137098,
+    "ast_hash": "634e8bfba06f32db6eeef13442d1090f",
+    "semantic_hash": "634e8bfba06f32db6eeef13442d1090f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\shared.tsx": {
+    "mtime": 1783014369.137098,
+    "ast_hash": "f3e976b131cd91a7b4e4dbd7b555fea4",
+    "semantic_hash": "f3e976b131cd91a7b4e4dbd7b555fea4"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\flows\\validation-panel.tsx": {
+    "mtime": 1783014369.137098,
+    "ast_hash": "56cf1a02d6440e5833062ec2ca85047a",
+    "semantic_hash": "56cf1a02d6440e5833062ec2ca85047a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\contact-sidebar.tsx": {
+    "mtime": 1783014369.138095,
+    "ast_hash": "716bc4b49106afdc0e813a9906c392da",
+    "semantic_hash": "716bc4b49106afdc0e813a9906c392da"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\conversation-list.tsx": {
+    "mtime": 1783014369.138095,
+    "ast_hash": "142fcbd08b8c666881284406bda54e07",
+    "semantic_hash": "142fcbd08b8c666881284406bda54e07"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\message-actions.tsx": {
+    "mtime": 1783014369.138095,
+    "ast_hash": "569c1a7502b93d50a84988b7dafb9b83",
+    "semantic_hash": "569c1a7502b93d50a84988b7dafb9b83"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\message-bubble.tsx": {
+    "mtime": 1783014369.1391003,
+    "ast_hash": "f5d43ffb31880cbb947feac093cbaead",
+    "semantic_hash": "f5d43ffb31880cbb947feac093cbaead"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\message-composer.tsx": {
+    "mtime": 1783014369.1391003,
+    "ast_hash": "80b8da6770be3c7bc50f1b18937f2f1e",
+    "semantic_hash": "80b8da6770be3c7bc50f1b18937f2f1e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\message-reactions.tsx": {
+    "mtime": 1783014369.1391003,
+    "ast_hash": "bebf04d67dd73eb17b653c2a8bcb4f74",
+    "semantic_hash": "bebf04d67dd73eb17b653c2a8bcb4f74"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\message-thread.tsx": {
+    "mtime": 1783014369.1400928,
+    "ast_hash": "a4073f91434fd27c8bb07cd61b615e38",
+    "semantic_hash": "a4073f91434fd27c8bb07cd61b615e38"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\reply-quote.tsx": {
+    "mtime": 1783014369.1400928,
+    "ast_hash": "04360cdfe145fd81f7f4b4421b14f5bd",
+    "semantic_hash": "04360cdfe145fd81f7f4b4421b14f5bd"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\inbox\\template-picker.tsx": {
+    "mtime": 1783014369.1400928,
+    "ast_hash": "cc2ad8fd89f53c86a811c162b4b426b9",
+    "semantic_hash": "cc2ad8fd89f53c86a811c162b4b426b9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\layout\\header.tsx": {
+    "mtime": 1783014369.1400928,
+    "ast_hash": "6314f83ba5287c2c8c62f81976382e23",
+    "semantic_hash": "6314f83ba5287c2c8c62f81976382e23"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\layout\\mode-toggle.tsx": {
+    "mtime": 1783014369.1410985,
+    "ast_hash": "184ffd67fb5308b66ed5b6736e1e514f",
+    "semantic_hash": "184ffd67fb5308b66ed5b6736e1e514f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\layout\\sidebar.tsx": {
+    "mtime": 1783014369.1410985,
+    "ast_hash": "0343df6bc1fd42025fadf13190a4c30e",
+    "semantic_hash": "0343df6bc1fd42025fadf13190a4c30e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\pipelines\\deal-card.tsx": {
+    "mtime": 1783014369.1416104,
+    "ast_hash": "8f72ca8f339251483e6aafab8beb551a",
+    "semantic_hash": "8f72ca8f339251483e6aafab8beb551a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\pipelines\\deal-form.tsx": {
+    "mtime": 1783014369.1416104,
+    "ast_hash": "eb627fc524622dbed961a0a83ecd64dc",
+    "semantic_hash": "eb627fc524622dbed961a0a83ecd64dc"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\pipelines\\pipeline-analytics.tsx": {
+    "mtime": 1783014369.1416104,
+    "ast_hash": "15234f8f17ffbc3fa024c86af3f3056c",
+    "semantic_hash": "15234f8f17ffbc3fa024c86af3f3056c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\pipelines\\pipeline-board.tsx": {
+    "mtime": 1783014369.1426272,
+    "ast_hash": "ea41673dc056bcb730d94e81a3e29372",
+    "semantic_hash": "ea41673dc056bcb730d94e81a3e29372"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\pipelines\\pipeline-settings.tsx": {
+    "mtime": 1783014369.1426272,
+    "ast_hash": "e94d5db9ffbe6f67896dc9f194fab59b",
+    "semantic_hash": "e94d5db9ffbe6f67896dc9f194fab59b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\presence\\presence-dot.tsx": {
+    "mtime": 1783014369.1426272,
+    "ast_hash": "aece1ebd623bbdba67cb1ba5fdc6fc56",
+    "semantic_hash": "aece1ebd623bbdba67cb1ba5fdc6fc56"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\presence\\presence-heartbeat.tsx": {
+    "mtime": 1783014369.1436417,
+    "ast_hash": "fa896cd9fa3761848b02b075a12457c4",
+    "semantic_hash": "fa896cd9fa3761848b02b075a12457c4"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\ai-config.tsx": {
+    "mtime": 1783014369.1436417,
+    "ast_hash": "d84b7a16191af8432e5a78c23ec417f5",
+    "semantic_hash": "d84b7a16191af8432e5a78c23ec417f5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\ai-knowledge.tsx": {
+    "mtime": 1783014369.1436417,
+    "ast_hash": "308c50d1b99b075f4836ace9f68e8ab5",
+    "semantic_hash": "308c50d1b99b075f4836ace9f68e8ab5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\api-keys-settings.tsx": {
+    "mtime": 1783014369.1448882,
+    "ast_hash": "5fed3aa11e19badfb7065e86594c8b7a",
+    "semantic_hash": "5fed3aa11e19badfb7065e86594c8b7a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\appearance-panel.tsx": {
+    "mtime": 1783014369.1448882,
+    "ast_hash": "9bf2c69ddc0b842b4230966b66e848ac",
+    "semantic_hash": "9bf2c69ddc0b842b4230966b66e848ac"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\custom-fields-settings.tsx": {
+    "mtime": 1783014369.1448882,
+    "ast_hash": "01b9bda27acf217c8b523da30e4e027d",
+    "semantic_hash": "01b9bda27acf217c8b523da30e4e027d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\deals-settings.tsx": {
+    "mtime": 1783014369.1458762,
+    "ast_hash": "c62948af37a4d78d5884da29c11db162",
+    "semantic_hash": "c62948af37a4d78d5884da29c11db162"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\fields-and-tags-panel.tsx": {
+    "mtime": 1783014369.1461768,
+    "ast_hash": "440b697621479613754c18d605fafeff",
+    "semantic_hash": "440b697621479613754c18d605fafeff"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\invite-member-dialog.tsx": {
+    "mtime": 1783014369.1461768,
+    "ast_hash": "09608662684735f23e62f7ebffd9e7c4",
+    "semantic_hash": "09608662684735f23e62f7ebffd9e7c4"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\members-tab.tsx": {
+    "mtime": 1783014369.1461768,
+    "ast_hash": "55fa417b34bd8259e131d92e3340f662",
+    "semantic_hash": "55fa417b34bd8259e131d92e3340f662"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\profile-form.tsx": {
+    "mtime": 1783014369.1471899,
+    "ast_hash": "513acde3e6fee4328d4922a26dda313f",
+    "semantic_hash": "513acde3e6fee4328d4922a26dda313f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\role-meta.ts": {
+    "mtime": 1783014369.1471899,
+    "ast_hash": "cde3687466b62343439df637f4954b2b",
+    "semantic_hash": "cde3687466b62343439df637f4954b2b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\security-panel.tsx": {
+    "mtime": 1783014369.1471899,
+    "ast_hash": "a32c16d69aed5117685e92b467d46d98",
+    "semantic_hash": "a32c16d69aed5117685e92b467d46d98"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\sessions-card.tsx": {
+    "mtime": 1783014369.148197,
+    "ast_hash": "9a686de82f048a444377587d51498d81",
+    "semantic_hash": "9a686de82f048a444377587d51498d81"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\settings-chip.tsx": {
+    "mtime": 1783014369.148197,
+    "ast_hash": "38d179bb2c637b0e502043dcf5b6b409",
+    "semantic_hash": "38d179bb2c637b0e502043dcf5b6b409"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\settings-overview.tsx": {
+    "mtime": 1783014369.148197,
+    "ast_hash": "b256b494af046ebdb21550affe5cc996",
+    "semantic_hash": "b256b494af046ebdb21550affe5cc996"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\settings-panel-head.tsx": {
+    "mtime": 1783014369.148197,
+    "ast_hash": "74daebac787be7075978c82402927611",
+    "semantic_hash": "74daebac787be7075978c82402927611"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\settings-rail.tsx": {
+    "mtime": 1783014369.148197,
+    "ast_hash": "64e9e465711482f2fa8dd69434825e9c",
+    "semantic_hash": "64e9e465711482f2fa8dd69434825e9c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\settings-sections.ts": {
+    "mtime": 1783014369.1491942,
+    "ast_hash": "59d73e6ebf9bbf5377cf489afa44d907",
+    "semantic_hash": "59d73e6ebf9bbf5377cf489afa44d907"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\tag-manager.tsx": {
+    "mtime": 1783014369.1491942,
+    "ast_hash": "e1c20c4d66552baa3bc7cb175e86eabd",
+    "semantic_hash": "e1c20c4d66552baa3bc7cb175e86eabd"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\template-manager.tsx": {
+    "mtime": 1783014369.1491942,
+    "ast_hash": "044dcba2bad45887ae4cc03d49bfc8d7",
+    "semantic_hash": "044dcba2bad45887ae4cc03d49bfc8d7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\settings\\whatsapp-config.tsx": {
+    "mtime": 1783014369.1501973,
+    "ast_hash": "284d592d5765e6c5f61a2e9b3d1a9c5e",
+    "semantic_hash": "284d592d5765e6c5f61a2e9b3d1a9c5e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\themed-toaster.tsx": {
+    "mtime": 1783014369.1501973,
+    "ast_hash": "0f84fd898644d5cdce7a03ea8f61f45b",
+    "semantic_hash": "0f84fd898644d5cdce7a03ea8f61f45b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\tremor\\bar-chart.tsx": {
+    "mtime": 1783014369.1501973,
+    "ast_hash": "3848c86e538f6580b6d9ca1f3204a8cb",
+    "semantic_hash": "3848c86e538f6580b6d9ca1f3204a8cb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\tremor\\chart-colors.ts": {
+    "mtime": 1783014369.1501973,
+    "ast_hash": "38ae5ac29fa129640ac969f35fef26d0",
+    "semantic_hash": "38ae5ac29fa129640ac969f35fef26d0"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\tremor\\get-y-axis-domain.ts": {
+    "mtime": 1783014369.151203,
+    "ast_hash": "4d2dfc941eb115a5ba25ba86b6f15688",
+    "semantic_hash": "4d2dfc941eb115a5ba25ba86b6f15688"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\tremor\\use-on-window-resize.ts": {
+    "mtime": 1783014369.151203,
+    "ast_hash": "d04bfd74522848e2ade47eefdab012e0",
+    "semantic_hash": "d04bfd74522848e2ade47eefdab012e0"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\accordion.tsx": {
+    "mtime": 1783014369.1517105,
+    "ast_hash": "be58312c23220e87e71f0e5a120946cc",
+    "semantic_hash": "be58312c23220e87e71f0e5a120946cc"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\alert.tsx": {
+    "mtime": 1783014369.1517105,
+    "ast_hash": "25fb84620c8820f7b16c2412a1e31803",
+    "semantic_hash": "25fb84620c8820f7b16c2412a1e31803"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\avatar.tsx": {
+    "mtime": 1783014369.1517105,
+    "ast_hash": "027beea3f5aab3ffb39aaf085cb78f95",
+    "semantic_hash": "027beea3f5aab3ffb39aaf085cb78f95"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\badge.tsx": {
+    "mtime": 1783014369.1517105,
+    "ast_hash": "1ff3e04a7fd408f9bd7520187dce5d19",
+    "semantic_hash": "1ff3e04a7fd408f9bd7520187dce5d19"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\button.tsx": {
+    "mtime": 1783014369.1517105,
+    "ast_hash": "fa7dc9bec92a2ea0344e2a5c4738514f",
+    "semantic_hash": "fa7dc9bec92a2ea0344e2a5c4738514f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\card.tsx": {
+    "mtime": 1783014369.1527305,
+    "ast_hash": "ee74a83be6bb8fc3473cb6cceffe8813",
+    "semantic_hash": "ee74a83be6bb8fc3473cb6cceffe8813"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\checkbox.tsx": {
+    "mtime": 1783014369.1527305,
+    "ast_hash": "0b7034d9047000d5d7117d7793b16bea",
+    "semantic_hash": "0b7034d9047000d5d7117d7793b16bea"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\dialog.tsx": {
+    "mtime": 1783014369.1527305,
+    "ast_hash": "429e9ad713ba266cc3b4e9776d9b13c3",
+    "semantic_hash": "429e9ad713ba266cc3b4e9776d9b13c3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\dropdown-menu.tsx": {
+    "mtime": 1783014369.153735,
+    "ast_hash": "89728fd5784555d58a9ad1c72b6a803d",
+    "semantic_hash": "89728fd5784555d58a9ad1c72b6a803d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\gated-button.tsx": {
+    "mtime": 1783014369.153735,
+    "ast_hash": "c87a39425edece280896a3a5f304700a",
+    "semantic_hash": "c87a39425edece280896a3a5f304700a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\input.tsx": {
+    "mtime": 1783014369.153735,
+    "ast_hash": "da33823853390b57ac04230a67657585",
+    "semantic_hash": "da33823853390b57ac04230a67657585"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\label.tsx": {
+    "mtime": 1783014369.153735,
+    "ast_hash": "ed79a93777c1e0f0337c6b3943290998",
+    "semantic_hash": "ed79a93777c1e0f0337c6b3943290998"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\popover.tsx": {
+    "mtime": 1783014369.153735,
+    "ast_hash": "f4581d52d39b76ae56cf76c1e602fd9c",
+    "semantic_hash": "f4581d52d39b76ae56cf76c1e602fd9c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\radio-group.tsx": {
+    "mtime": 1783014369.1547492,
+    "ast_hash": "991d52ccdce36a675cc2986afa5e1d0c",
+    "semantic_hash": "991d52ccdce36a675cc2986afa5e1d0c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\scroll-area.tsx": {
+    "mtime": 1783014369.1547492,
+    "ast_hash": "7e213fb00f86a1b00b2df7cfab32525d",
+    "semantic_hash": "7e213fb00f86a1b00b2df7cfab32525d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\select.tsx": {
+    "mtime": 1783014369.1547492,
+    "ast_hash": "fc7d964889fe17cca9fc412266dba5d1",
+    "semantic_hash": "fc7d964889fe17cca9fc412266dba5d1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\separator.tsx": {
+    "mtime": 1783014369.1547492,
+    "ast_hash": "bb51ace4279e49d0a4628fafa6ea10b9",
+    "semantic_hash": "bb51ace4279e49d0a4628fafa6ea10b9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\sheet.tsx": {
+    "mtime": 1783014369.1547492,
+    "ast_hash": "dcea7ec4c85c3d4f45cf08a532220855",
+    "semantic_hash": "dcea7ec4c85c3d4f45cf08a532220855"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\switch.tsx": {
+    "mtime": 1783014369.155741,
+    "ast_hash": "055343fb66f7c95f60d73785c45eb195",
+    "semantic_hash": "055343fb66f7c95f60d73785c45eb195"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\table.tsx": {
+    "mtime": 1783014369.155741,
+    "ast_hash": "7424f42ca135637e99ac19646cbb6625",
+    "semantic_hash": "7424f42ca135637e99ac19646cbb6625"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\tabs.tsx": {
+    "mtime": 1783014369.155741,
+    "ast_hash": "aa67dc7b086fe22106b124f2c5a7fd3b",
+    "semantic_hash": "aa67dc7b086fe22106b124f2c5a7fd3b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\textarea.tsx": {
+    "mtime": 1783014369.155741,
+    "ast_hash": "378ccca2b6eee051a23c1e6d7bc80952",
+    "semantic_hash": "378ccca2b6eee051a23c1e6d7bc80952"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\components\\ui\\tooltip.tsx": {
+    "mtime": 1783014369.155741,
+    "ast_hash": "498f1fcb6267150c8026b8e17a400607",
+    "semantic_hash": "498f1fcb6267150c8026b8e17a400607"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-auth.tsx": {
+    "mtime": 1783014369.1567488,
+    "ast_hash": "824b04bf68ce9767a72aeb97b624d037",
+    "semantic_hash": "824b04bf68ce9767a72aeb97b624d037"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-broadcast-sending.ts": {
+    "mtime": 1783014369.1567488,
+    "ast_hash": "24c25de806cd452fcca3e0e62fb0e104",
+    "semantic_hash": "24c25de806cd452fcca3e0e62fb0e104"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-can.ts": {
+    "mtime": 1783014369.1567488,
+    "ast_hash": "4292262a1ef184c1c96d304113e9f8ec",
+    "semantic_hash": "4292262a1ef184c1c96d304113e9f8ec"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-presence.ts": {
+    "mtime": 1783014369.1577415,
+    "ast_hash": "7733f8ce76bf1580c634fb7b14ce516c",
+    "semantic_hash": "7733f8ce76bf1580c634fb7b14ce516c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-realtime.ts": {
+    "mtime": 1783014369.1577415,
+    "ast_hash": "b4a26c97d9d6f2b957a0b26b29b394d2",
+    "semantic_hash": "b4a26c97d9d6f2b957a0b26b29b394d2"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-theme.tsx": {
+    "mtime": 1783014369.1577415,
+    "ast_hash": "65a486316b2c29350e8af32465b4e13f",
+    "semantic_hash": "65a486316b2c29350e8af32465b4e13f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-total-unread.ts": {
+    "mtime": 1783014369.1577415,
+    "ast_hash": "f143dc8c9377316ea0a712ada8aaeaac",
+    "semantic_hash": "f143dc8c9377316ea0a712ada8aaeaac"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\hooks\\use-unread-notifications.ts": {
+    "mtime": 1783014369.1587336,
+    "ast_hash": "e34f31152d7c1790b2d2aef659aaca34",
+    "semantic_hash": "e34f31152d7c1790b2d2aef659aaca34"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\admin-client.ts": {
+    "mtime": 1783014369.1587336,
+    "ast_hash": "1f70f4b60b9cebb36e2304822d1718f1",
+    "semantic_hash": "1f70f4b60b9cebb36e2304822d1718f1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\auto-reply.test.ts": {
+    "mtime": 1783014369.1587336,
+    "ast_hash": "e5f03f06222632ed80c606f5aaa2ee7c",
+    "semantic_hash": "e5f03f06222632ed80c606f5aaa2ee7c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\auto-reply.ts": {
+    "mtime": 1783014369.1587336,
+    "ast_hash": "aff367a628f742db13a838dee054e358",
+    "semantic_hash": "aff367a628f742db13a838dee054e358"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\chunk.test.ts": {
+    "mtime": 1783014369.159741,
+    "ast_hash": "c63efd351faec5add1357a49acb74c23",
+    "semantic_hash": "c63efd351faec5add1357a49acb74c23"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\chunk.ts": {
+    "mtime": 1783014369.159741,
+    "ast_hash": "8f45f9ea2a4734007a462224b5944e93",
+    "semantic_hash": "8f45f9ea2a4734007a462224b5944e93"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\config.test.ts": {
+    "mtime": 1783014369.159741,
+    "ast_hash": "e73bc3877f722a87841824c2f1f0e92d",
+    "semantic_hash": "e73bc3877f722a87841824c2f1f0e92d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\config.ts": {
+    "mtime": 1783014369.159741,
+    "ast_hash": "5a597f3da4c03d153e2bc811ee530abe",
+    "semantic_hash": "5a597f3da4c03d153e2bc811ee530abe"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\context.test.ts": {
+    "mtime": 1783014369.159741,
+    "ast_hash": "0f8c2285ebcd41ba79fca09c39870e7e",
+    "semantic_hash": "0f8c2285ebcd41ba79fca09c39870e7e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\context.ts": {
+    "mtime": 1783014369.159741,
+    "ast_hash": "12e4c7ff81b62a1c160889c665360f30",
+    "semantic_hash": "12e4c7ff81b62a1c160889c665360f30"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\defaults.ts": {
+    "mtime": 1783014369.1612763,
+    "ast_hash": "1a5ca7e854b83f32dc30aef3786c68f6",
+    "semantic_hash": "1a5ca7e854b83f32dc30aef3786c68f6"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\embeddings.test.ts": {
+    "mtime": 1783014369.1612763,
+    "ast_hash": "258ed92bda063eff9df5bacafc8769ca",
+    "semantic_hash": "258ed92bda063eff9df5bacafc8769ca"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\embeddings.ts": {
+    "mtime": 1783014369.1612763,
+    "ast_hash": "b44343d2865aee64f511b5c2bfe82a7e",
+    "semantic_hash": "b44343d2865aee64f511b5c2bfe82a7e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\generate.test.ts": {
+    "mtime": 1783014369.1623135,
+    "ast_hash": "fccad458841bc3ac0436435413323324",
+    "semantic_hash": "fccad458841bc3ac0436435413323324"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\generate.ts": {
+    "mtime": 1783014369.1623135,
+    "ast_hash": "eb4744934918828e2b8ac4c6bfe239dd",
+    "semantic_hash": "eb4744934918828e2b8ac4c6bfe239dd"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\knowledge.test.ts": {
+    "mtime": 1783014369.1623135,
+    "ast_hash": "0f154af34978b09e1bf2c3e5f0c420ec",
+    "semantic_hash": "0f154af34978b09e1bf2c3e5f0c420ec"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\knowledge.ts": {
+    "mtime": 1783014369.1623135,
+    "ast_hash": "4636d8e6cbb4a58fdd2161f31aae5ff1",
+    "semantic_hash": "4636d8e6cbb4a58fdd2161f31aae5ff1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\providers\\anthropic.ts": {
+    "mtime": 1783014369.1633124,
+    "ast_hash": "7b315a12cadbfa4b4fd0c0d1f83bbab5",
+    "semantic_hash": "7b315a12cadbfa4b4fd0c0d1f83bbab5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\providers\\openai.ts": {
+    "mtime": 1783014369.1633124,
+    "ast_hash": "95210193b186c0fa90cf4446ecf2bd24",
+    "semantic_hash": "95210193b186c0fa90cf4446ecf2bd24"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\providers\\shared.ts": {
+    "mtime": 1783014369.1633124,
+    "ast_hash": "df00ef7fdb68dc24837ba047239e7326",
+    "semantic_hash": "df00ef7fdb68dc24837ba047239e7326"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\query.test.ts": {
+    "mtime": 1783014369.1633124,
+    "ast_hash": "f7fa2fe9442419c9ee449a8cb73b79e3",
+    "semantic_hash": "f7fa2fe9442419c9ee449a8cb73b79e3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\query.ts": {
+    "mtime": 1783014369.164318,
+    "ast_hash": "85e6bd9b12b1d6c0e274d60cb94ca394",
+    "semantic_hash": "85e6bd9b12b1d6c0e274d60cb94ca394"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\types.ts": {
+    "mtime": 1783014369.164318,
+    "ast_hash": "71591087a1f27438a5bb0a4d8e0675a1",
+    "semantic_hash": "71591087a1f27438a5bb0a4d8e0675a1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\ai\\validate.ts": {
+    "mtime": 1783014369.164318,
+    "ast_hash": "29c9cc329c53e29a2f41eeebf32cb42f",
+    "semantic_hash": "29c9cc329c53e29a2f41eeebf32cb42f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api-keys\\keys.test.ts": {
+    "mtime": 1783014369.164318,
+    "ast_hash": "3d1e3e3334cac3f5baf2ac9b04cd72fb",
+    "semantic_hash": "3d1e3e3334cac3f5baf2ac9b04cd72fb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api-keys\\keys.ts": {
+    "mtime": 1783014369.165315,
+    "ast_hash": "6abfd976bcf7c22ac5369c7563ae0e0b",
+    "semantic_hash": "6abfd976bcf7c22ac5369c7563ae0e0b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api-keys\\scopes.test.ts": {
+    "mtime": 1783014369.165315,
+    "ast_hash": "7463d5a05bf5ea3b456fd64165b261e9",
+    "semantic_hash": "7463d5a05bf5ea3b456fd64165b261e9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api-keys\\scopes.ts": {
+    "mtime": 1783014369.165315,
+    "ast_hash": "2f7d5a0669f52a55dfad0053d7e15f60",
+    "semantic_hash": "2f7d5a0669f52a55dfad0053d7e15f60"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api-keys\\store.ts": {
+    "mtime": 1783014369.165315,
+    "ast_hash": "c53d31f8458216f498e5c258c90d0150",
+    "semantic_hash": "c53d31f8458216f498e5c258c90d0150"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api\\v1\\contacts.test.ts": {
+    "mtime": 1783014369.1663198,
+    "ast_hash": "38c8e627f3d926cc050dfd003409e40b",
+    "semantic_hash": "38c8e627f3d926cc050dfd003409e40b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api\\v1\\contacts.ts": {
+    "mtime": 1783014369.1663198,
+    "ast_hash": "0c21b80d59f0d1353cd76a03b1ce146e",
+    "semantic_hash": "0c21b80d59f0d1353cd76a03b1ce146e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api\\v1\\conversations.test.ts": {
+    "mtime": 1783014369.1663198,
+    "ast_hash": "7379bbd234cc442ca3c08ba18af47943",
+    "semantic_hash": "7379bbd234cc442ca3c08ba18af47943"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api\\v1\\conversations.ts": {
+    "mtime": 1783014369.1663198,
+    "ast_hash": "2991368ceba45c9ca5cbebff365f4464",
+    "semantic_hash": "2991368ceba45c9ca5cbebff365f4464"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api\\v1\\pagination.test.ts": {
+    "mtime": 1783014369.167318,
+    "ast_hash": "7f12ed192e5b18be56c2e8cdb4d25af9",
+    "semantic_hash": "7f12ed192e5b18be56c2e8cdb4d25af9"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api\\v1\\pagination.ts": {
+    "mtime": 1783014369.167318,
+    "ast_hash": "b0e8ec68923122127fd4b65d92c29dad",
+    "semantic_hash": "b0e8ec68923122127fd4b65d92c29dad"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\api\\v1\\respond.ts": {
+    "mtime": 1783014369.167318,
+    "ast_hash": "6b73a6cf16046df011280f2aa64c881c",
+    "semantic_hash": "6b73a6cf16046df011280f2aa64c881c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\account.test.ts": {
+    "mtime": 1783014369.1682894,
+    "ast_hash": "ecf3a62ebceff6d2e4c0730ae21d9c92",
+    "semantic_hash": "ecf3a62ebceff6d2e4c0730ae21d9c92"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\account.ts": {
+    "mtime": 1783014369.1682894,
+    "ast_hash": "abde4bfd79d3371baa05cf4e3d99da2a",
+    "semantic_hash": "abde4bfd79d3371baa05cf4e3d99da2a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\api-context.test.ts": {
+    "mtime": 1783014369.1682894,
+    "ast_hash": "ed26426f328b2cc6e6c6ab264565d272",
+    "semantic_hash": "ed26426f328b2cc6e6c6ab264565d272"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\api-context.ts": {
+    "mtime": 1783014369.1682894,
+    "ast_hash": "988b878b3a2d48354e872ba55c3dd65a",
+    "semantic_hash": "988b878b3a2d48354e872ba55c3dd65a"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\invitations.test.ts": {
+    "mtime": 1783014369.1694982,
+    "ast_hash": "41a17537a88148edf6b168998e825849",
+    "semantic_hash": "41a17537a88148edf6b168998e825849"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\invitations.ts": {
+    "mtime": 1783014369.1694982,
+    "ast_hash": "1b4c212e57dab51703871da16a898279",
+    "semantic_hash": "1b4c212e57dab51703871da16a898279"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\roles.test.ts": {
+    "mtime": 1783014369.1694982,
+    "ast_hash": "0cc34fa183730e9857edfbed010f24bb",
+    "semantic_hash": "0cc34fa183730e9857edfbed010f24bb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\auth\\roles.ts": {
+    "mtime": 1783014369.1704788,
+    "ast_hash": "57428a3b2688bbcdf45e234dfba77dbe",
+    "semantic_hash": "57428a3b2688bbcdf45e234dfba77dbe"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\admin-client.ts": {
+    "mtime": 1783014369.1704788,
+    "ast_hash": "fcd5641dcf67c0bee2b953a27205dd2b",
+    "semantic_hash": "fcd5641dcf67c0bee2b953a27205dd2b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\engine.test.ts": {
+    "mtime": 1783014369.1704788,
+    "ast_hash": "1c9bfa567a88d0a1f7d38daf68dc8b51",
+    "semantic_hash": "1c9bfa567a88d0a1f7d38daf68dc8b51"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\engine.ts": {
+    "mtime": 1783014369.1704788,
+    "ast_hash": "9be82aab73dfec23c4d8b3795b2e52e6",
+    "semantic_hash": "9be82aab73dfec23c4d8b3795b2e52e6"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\meta-send.ts": {
+    "mtime": 1783014369.171762,
+    "ast_hash": "12ff58b85df8bd5bd6b726a6aa568dab",
+    "semantic_hash": "12ff58b85df8bd5bd6b726a6aa568dab"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\steps-tree.ts": {
+    "mtime": 1783014369.171762,
+    "ast_hash": "12b2fbfce2eb3b109fb94a2c373f3873",
+    "semantic_hash": "12b2fbfce2eb3b109fb94a2c373f3873"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\templates.ts": {
+    "mtime": 1783014369.171762,
+    "ast_hash": "172bec1a66bffaf1bdf0d9308bf18dc6",
+    "semantic_hash": "172bec1a66bffaf1bdf0d9308bf18dc6"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\trigger-meta.ts": {
+    "mtime": 1783014369.171762,
+    "ast_hash": "c8703b65de8bc3922432b64970251d0e",
+    "semantic_hash": "c8703b65de8bc3922432b64970251d0e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\validate.test.ts": {
+    "mtime": 1783014369.1727674,
+    "ast_hash": "d3c81fb8abcdac31264f00a2604a871c",
+    "semantic_hash": "d3c81fb8abcdac31264f00a2604a871c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\automations\\validate.ts": {
+    "mtime": 1783014369.1727674,
+    "ast_hash": "8eccdadc07b58456f4c4d7fb921c7714",
+    "semantic_hash": "8eccdadc07b58456f4c4d7fb921c7714"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\broadcast-status.test.ts": {
+    "mtime": 1783014369.1727674,
+    "ast_hash": "e1935a3df4f6593f5469bb1844fdc267",
+    "semantic_hash": "e1935a3df4f6593f5469bb1844fdc267"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\broadcast-status.ts": {
+    "mtime": 1783014369.1727674,
+    "ast_hash": "82af520d8b84c57928d3ddf7a426b04b",
+    "semantic_hash": "82af520d8b84c57928d3ddf7a426b04b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\contacts\\dedupe.test.ts": {
+    "mtime": 1783014369.1737728,
+    "ast_hash": "81d0e7f4eb325f45219ed0266c9a00b3",
+    "semantic_hash": "81d0e7f4eb325f45219ed0266c9a00b3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\contacts\\dedupe.ts": {
+    "mtime": 1783014369.1737728,
+    "ast_hash": "90051e1c387136a8d94130f020eb7146",
+    "semantic_hash": "90051e1c387136a8d94130f020eb7146"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\contacts\\parse-contact-csv.test.ts": {
+    "mtime": 1783014369.1737728,
+    "ast_hash": "48c97d32609607b508c78a68254fc8b7",
+    "semantic_hash": "48c97d32609607b508c78a68254fc8b7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\contacts\\parse-contact-csv.ts": {
+    "mtime": 1783014369.1737728,
+    "ast_hash": "5056b2321797ef244838cd7b0ed29bca",
+    "semantic_hash": "5056b2321797ef244838cd7b0ed29bca"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\contacts\\resolve-import-tags.ts": {
+    "mtime": 1783014369.1747904,
+    "ast_hash": "f3bf041cd73bb29b7aed08f72f39fb93",
+    "semantic_hash": "f3bf041cd73bb29b7aed08f72f39fb93"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\currency.test.ts": {
+    "mtime": 1783014369.1747904,
+    "ast_hash": "33ecaa3d4f43ee929e9990901387d8ba",
+    "semantic_hash": "33ecaa3d4f43ee929e9990901387d8ba"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\currency.ts": {
+    "mtime": 1783014369.1747904,
+    "ast_hash": "01f96edcb41023c8bba80e60a9564a26",
+    "semantic_hash": "01f96edcb41023c8bba80e60a9564a26"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\dashboard\\date-utils.test.ts": {
+    "mtime": 1783014369.1747904,
+    "ast_hash": "1a2eb1ad82912e3b960772a402a17605",
+    "semantic_hash": "1a2eb1ad82912e3b960772a402a17605"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\dashboard\\date-utils.ts": {
+    "mtime": 1783014369.175774,
+    "ast_hash": "3db73ea1c2dc13e3f7b757e3bc579c67",
+    "semantic_hash": "3db73ea1c2dc13e3f7b757e3bc579c67"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\dashboard\\queries.ts": {
+    "mtime": 1783014369.175774,
+    "ast_hash": "0e531784c3352f684afafb1f729f658d",
+    "semantic_hash": "0e531784c3352f684afafb1f729f658d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\dashboard\\types.ts": {
+    "mtime": 1783014369.175774,
+    "ast_hash": "bd786808074d82e3f488800e1798edfc",
+    "semantic_hash": "bd786808074d82e3f488800e1798edfc"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\admin-client.ts": {
+    "mtime": 1783014369.1767845,
+    "ast_hash": "a89fdaf6a3b156d552476930671b9064",
+    "semantic_hash": "a89fdaf6a3b156d552476930671b9064"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\edges.test.ts": {
+    "mtime": 1783014369.1767845,
+    "ast_hash": "4be13894b76ead7fb8e86d298901d724",
+    "semantic_hash": "4be13894b76ead7fb8e86d298901d724"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\edges.ts": {
+    "mtime": 1783014369.1767845,
+    "ast_hash": "2449b7e4ecd424100ccaf4440cec690e",
+    "semantic_hash": "2449b7e4ecd424100ccaf4440cec690e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\engine.test.ts": {
+    "mtime": 1783014369.1767845,
+    "ast_hash": "cf9934a1c42e0d9343f1fa8b21eb526d",
+    "semantic_hash": "cf9934a1c42e0d9343f1fa8b21eb526d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\engine.ts": {
+    "mtime": 1783014369.177781,
+    "ast_hash": "20832b9a45990b66aa03b5b08fc72bfb",
+    "semantic_hash": "20832b9a45990b66aa03b5b08fc72bfb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\fallback.test.ts": {
+    "mtime": 1783014369.177781,
+    "ast_hash": "410bee95bb51d1d4a36d5a7a60edf33b",
+    "semantic_hash": "410bee95bb51d1d4a36d5a7a60edf33b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\fallback.ts": {
+    "mtime": 1783014369.1787815,
+    "ast_hash": "cfe2ce4ed97c0ce3209177b1ecc1cb3e",
+    "semantic_hash": "cfe2ce4ed97c0ce3209177b1ecc1cb3e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\layout.test.ts": {
+    "mtime": 1783014369.1787815,
+    "ast_hash": "0d3fa23b4b004225529426d135fd6214",
+    "semantic_hash": "0d3fa23b4b004225529426d135fd6214"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\layout.ts": {
+    "mtime": 1783014369.1787815,
+    "ast_hash": "235ea2da37390a2427fa1003a08b3972",
+    "semantic_hash": "235ea2da37390a2427fa1003a08b3972"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\meta-send.ts": {
+    "mtime": 1783014369.1787815,
+    "ast_hash": "7da605b0536dc4a61725c62238083c64",
+    "semantic_hash": "7da605b0536dc4a61725c62238083c64"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\templates.ts": {
+    "mtime": 1783014369.1787815,
+    "ast_hash": "1a6470ab26672a4a7b533c014238501b",
+    "semantic_hash": "1a6470ab26672a4a7b533c014238501b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\types.ts": {
+    "mtime": 1783014369.1797895,
+    "ast_hash": "a67ee74de3ed48260a939abc2f066a37",
+    "semantic_hash": "a67ee74de3ed48260a939abc2f066a37"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\validate.test.ts": {
+    "mtime": 1783014369.1797895,
+    "ast_hash": "6c00c09c18a53750ead234883ac94143",
+    "semantic_hash": "6c00c09c18a53750ead234883ac94143"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\flows\\validate.ts": {
+    "mtime": 1783014369.1797895,
+    "ast_hash": "95ce3686576a851610a4f2dbfa14ae1e",
+    "semantic_hash": "95ce3686576a851610a4f2dbfa14ae1e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\inbox\\conversations.test.ts": {
+    "mtime": 1783014369.1813097,
+    "ast_hash": "388bf6dd4b68d8301661312d9ee2c7fb",
+    "semantic_hash": "388bf6dd4b68d8301661312d9ee2c7fb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\inbox\\conversations.ts": {
+    "mtime": 1783014369.1813097,
+    "ast_hash": "9d597d204aff676b00ed012acda8a052",
+    "semantic_hash": "9d597d204aff676b00ed012acda8a052"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\presence.test.ts": {
+    "mtime": 1783014369.1813097,
+    "ast_hash": "f6a03615b5f89cac3888b6b3a632ccab",
+    "semantic_hash": "f6a03615b5f89cac3888b6b3a632ccab"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\presence.ts": {
+    "mtime": 1783014369.1813097,
+    "ast_hash": "f47fc403d849f165bcfd429bce4eefd2",
+    "semantic_hash": "f47fc403d849f165bcfd429bce4eefd2"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\rate-limit.test.ts": {
+    "mtime": 1783014369.1813097,
+    "ast_hash": "0fdd658e63f75df6fce40f421a36f2b6",
+    "semantic_hash": "0fdd658e63f75df6fce40f421a36f2b6"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\rate-limit.ts": {
+    "mtime": 1783014369.1823168,
+    "ast_hash": "50ab3caa40fdd48b4f7c83f3b14e307b",
+    "semantic_hash": "50ab3caa40fdd48b4f7c83f3b14e307b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\storage\\upload-media.test.ts": {
+    "mtime": 1783014369.1823168,
+    "ast_hash": "29512e167609787ed37ab28ff4f1f8de",
+    "semantic_hash": "29512e167609787ed37ab28ff4f1f8de"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\storage\\upload-media.ts": {
+    "mtime": 1783014369.1823168,
+    "ast_hash": "d8df626eaae319985cb8b2b9f800c6be",
+    "semantic_hash": "d8df626eaae319985cb8b2b9f800c6be"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\supabase\\client.ts": {
+    "mtime": 1783014369.1833234,
+    "ast_hash": "93acaa1aface6588d03a7e5b2762a4e5",
+    "semantic_hash": "93acaa1aface6588d03a7e5b2762a4e5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\supabase\\server.ts": {
+    "mtime": 1783014369.1833234,
+    "ast_hash": "a14db058f48275def453a327652bb40b",
+    "semantic_hash": "a14db058f48275def453a327652bb40b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\template-status.ts": {
+    "mtime": 1783014369.1833234,
+    "ast_hash": "fd0390ac64f9bc1fe3595afc58acac66",
+    "semantic_hash": "fd0390ac64f9bc1fe3595afc58acac66"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\themes.ts": {
+    "mtime": 1783014369.1833234,
+    "ast_hash": "4b83e4b5567915df1744ec333559c7d7",
+    "semantic_hash": "4b83e4b5567915df1744ec333559c7d7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\utils.ts": {
+    "mtime": 1783014369.18433,
+    "ast_hash": "1d8011eb18769078bf77502b220daa5e",
+    "semantic_hash": "1d8011eb18769078bf77502b220daa5e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\deliver.test.ts": {
+    "mtime": 1783014369.18433,
+    "ast_hash": "b09ca4de2391b3c37c016319f4aea660",
+    "semantic_hash": "b09ca4de2391b3c37c016319f4aea660"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\deliver.ts": {
+    "mtime": 1783014369.186317,
+    "ast_hash": "8e88443ee6bef48795ca2d77065a514b",
+    "semantic_hash": "8e88443ee6bef48795ca2d77065a514b"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\endpoints.test.ts": {
+    "mtime": 1783014369.186317,
+    "ast_hash": "925aea772c288a4a38d8fe17654f05c1",
+    "semantic_hash": "925aea772c288a4a38d8fe17654f05c1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\endpoints.ts": {
+    "mtime": 1783014369.186317,
+    "ast_hash": "d766e58c335ca913aca0a8743791abfc",
+    "semantic_hash": "d766e58c335ca913aca0a8743791abfc"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\events.test.ts": {
+    "mtime": 1783014369.186317,
+    "ast_hash": "35f3c0639c63186a9a0dfa5b81fd4d4c",
+    "semantic_hash": "35f3c0639c63186a9a0dfa5b81fd4d4c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\events.ts": {
+    "mtime": 1783014369.1873271,
+    "ast_hash": "8ac09c703cafc84edcaf25efaff0f9a1",
+    "semantic_hash": "8ac09c703cafc84edcaf25efaff0f9a1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\sign.test.ts": {
+    "mtime": 1783014369.1873271,
+    "ast_hash": "225cae8a209c9a173ede4cc91c14eec1",
+    "semantic_hash": "225cae8a209c9a173ede4cc91c14eec1"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\sign.ts": {
+    "mtime": 1783014369.1873271,
+    "ast_hash": "e0fa4ab5f8272e8464331bb69add930d",
+    "semantic_hash": "e0fa4ab5f8272e8464331bb69add930d"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\ssrf.test.ts": {
+    "mtime": 1783014369.1873271,
+    "ast_hash": "704ed15d489594cf4f248c768356d3ff",
+    "semantic_hash": "704ed15d489594cf4f248c768356d3ff"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\webhooks\\ssrf.ts": {
+    "mtime": 1783014369.188327,
+    "ast_hash": "86f8c1c06820e73ff9bd01056988cac5",
+    "semantic_hash": "86f8c1c06820e73ff9bd01056988cac5"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\broadcast-core.test.ts": {
+    "mtime": 1783014369.188327,
+    "ast_hash": "937fba4a76144be3cdaeeccbc19206ad",
+    "semantic_hash": "937fba4a76144be3cdaeeccbc19206ad"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\broadcast-core.ts": {
+    "mtime": 1783014369.188327,
+    "ast_hash": "898509753eeea6168cdf3dc80d509486",
+    "semantic_hash": "898509753eeea6168cdf3dc80d509486"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\encryption.test.ts": {
+    "mtime": 1783014369.188327,
+    "ast_hash": "70720b88237d01076ea2152b93167401",
+    "semantic_hash": "70720b88237d01076ea2152b93167401"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\encryption.ts": {
+    "mtime": 1783014369.1893327,
+    "ast_hash": "26f81c77c46cb22100231b60aefa40b3",
+    "semantic_hash": "26f81c77c46cb22100231b60aefa40b3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\meta-api.media.test.ts": {
+    "mtime": 1783014369.1893327,
+    "ast_hash": "faf9ccd5afbf9011ef9b5f972c718a14",
+    "semantic_hash": "faf9ccd5afbf9011ef9b5f972c718a14"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\meta-api.resumable.test.ts": {
+    "mtime": 1783014369.1893327,
+    "ast_hash": "2992deca8f1b5f34a60eef2485e16019",
+    "semantic_hash": "2992deca8f1b5f34a60eef2485e16019"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\meta-api.test.ts": {
+    "mtime": 1783014369.1893327,
+    "ast_hash": "f19c2402ef044a5c90fbf2667421e672",
+    "semantic_hash": "f19c2402ef044a5c90fbf2667421e672"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\meta-api.ts": {
+    "mtime": 1783014369.1903305,
+    "ast_hash": "6ceaf1b9f52a949cab60197a67863a03",
+    "semantic_hash": "6ceaf1b9f52a949cab60197a67863a03"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\phone-utils.test.ts": {
+    "mtime": 1783014369.1903305,
+    "ast_hash": "3f43bcf943c745718b93c80290657ac3",
+    "semantic_hash": "3f43bcf943c745718b93c80290657ac3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\phone-utils.ts": {
+    "mtime": 1783014369.1903305,
+    "ast_hash": "ce4af8ad1f649ac7dbb5dfb1fbbefda8",
+    "semantic_hash": "ce4af8ad1f649ac7dbb5dfb1fbbefda8"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\registration.test.ts": {
+    "mtime": 1783014369.1903305,
+    "ast_hash": "43a5cc4415d49dbea9a94740ef6cbded",
+    "semantic_hash": "43a5cc4415d49dbea9a94740ef6cbded"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\resolve-conversation.test.ts": {
+    "mtime": 1783014369.1903305,
+    "ast_hash": "6f5ba7cc13aefc163942b6c99bb26f3e",
+    "semantic_hash": "6f5ba7cc13aefc163942b6c99bb26f3e"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\resolve-conversation.ts": {
+    "mtime": 1783014369.1903305,
+    "ast_hash": "8a80cf710e2c55d9ce058c9c8e0ab047",
+    "semantic_hash": "8a80cf710e2c55d9ce058c9c8e0ab047"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\send-message.test.ts": {
+    "mtime": 1783014369.1903305,
+    "ast_hash": "ff9f9c3c99cf727bc82395d3997946d7",
+    "semantic_hash": "ff9f9c3c99cf727bc82395d3997946d7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\send-message.ts": {
+    "mtime": 1783014369.19186,
+    "ast_hash": "540ec29aef091f0399a6b859342d87e7",
+    "semantic_hash": "540ec29aef091f0399a6b859342d87e7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-components.test.ts": {
+    "mtime": 1783014369.19186,
+    "ast_hash": "34b5deab14106619eb49c911e7542189",
+    "semantic_hash": "34b5deab14106619eb49c911e7542189"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-components.ts": {
+    "mtime": 1783014369.19186,
+    "ast_hash": "f7eb12ecf543e22a87061883ba2c5742",
+    "semantic_hash": "f7eb12ecf543e22a87061883ba2c5742"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-header-handle.test.ts": {
+    "mtime": 1783014369.19186,
+    "ast_hash": "371033b6432ffcfc6196bc1c49473e42",
+    "semantic_hash": "371033b6432ffcfc6196bc1c49473e42"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-header-handle.ts": {
+    "mtime": 1783014369.192874,
+    "ast_hash": "be9de5415d59e296a277ef49cf71a331",
+    "semantic_hash": "be9de5415d59e296a277ef49cf71a331"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-lifecycle.test.ts": {
+    "mtime": 1783014369.192874,
+    "ast_hash": "d99585a65f29102db93c2aedce4efa78",
+    "semantic_hash": "d99585a65f29102db93c2aedce4efa78"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-row-guard.ts": {
+    "mtime": 1783014369.192874,
+    "ast_hash": "772586176e0446ce8827bed5c689e41c",
+    "semantic_hash": "772586176e0446ce8827bed5c689e41c"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-send-builder.test.ts": {
+    "mtime": 1783014369.1938722,
+    "ast_hash": "ed183280652569d4670a50d455b13df7",
+    "semantic_hash": "ed183280652569d4670a50d455b13df7"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-send-builder.ts": {
+    "mtime": 1783014369.1948762,
+    "ast_hash": "8c5e09a6b063aadaebbf8e1d61580deb",
+    "semantic_hash": "8c5e09a6b063aadaebbf8e1d61580deb"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-status-normalize.test.ts": {
+    "mtime": 1783014369.1948762,
+    "ast_hash": "59d315a2eb5e0dd748a26d54324a1465",
+    "semantic_hash": "59d315a2eb5e0dd748a26d54324a1465"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-status-normalize.ts": {
+    "mtime": 1783014369.1948762,
+    "ast_hash": "3e607202878500d5e1b528bf5d96ee23",
+    "semantic_hash": "3e607202878500d5e1b528bf5d96ee23"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-validators.test.ts": {
+    "mtime": 1783014369.1948762,
+    "ast_hash": "5946ee9fddf0e840386699a58e022685",
+    "semantic_hash": "5946ee9fddf0e840386699a58e022685"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-validators.ts": {
+    "mtime": 1783014369.195873,
+    "ast_hash": "f1f92484f5190756d3ec6f58d601cad3",
+    "semantic_hash": "f1f92484f5190756d3ec6f58d601cad3"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-webhook.test.ts": {
+    "mtime": 1783014369.195873,
+    "ast_hash": "3b2e689ca4fa6bd4a81c01de1269e483",
+    "semantic_hash": "3b2e689ca4fa6bd4a81c01de1269e483"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\template-webhook.ts": {
+    "mtime": 1783014369.195873,
+    "ast_hash": "68498dafe2b34d50bb8cbcd1120397a8",
+    "semantic_hash": "68498dafe2b34d50bb8cbcd1120397a8"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\webhook-signature.test.ts": {
+    "mtime": 1783014369.1968727,
+    "ast_hash": "236a2046f8a886d8c05765b4d011a3da",
+    "semantic_hash": "236a2046f8a886d8c05765b4d011a3da"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\lib\\whatsapp\\webhook-signature.ts": {
+    "mtime": 1783014369.1968727,
+    "ast_hash": "813da5c9a9f5610a52951f269aa6ee48",
+    "semantic_hash": "813da5c9a9f5610a52951f269aa6ee48"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\middleware.test.ts": {
+    "mtime": 1783014369.1968727,
+    "ast_hash": "c64edaa3b55a1b2ba4878b75d06dab3f",
+    "semantic_hash": "c64edaa3b55a1b2ba4878b75d06dab3f"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\middleware.ts": {
+    "mtime": 1783014369.1968727,
+    "ast_hash": "005a52ea3736a0485bb50b51b8f30582",
+    "semantic_hash": "005a52ea3736a0485bb50b51b8f30582"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\types\\index.ts": {
+    "mtime": 1783014369.1978705,
+    "ast_hash": "ad5dccbe98a21367b95a91cd167f7caf",
+    "semantic_hash": "ad5dccbe98a21367b95a91cd167f7caf"
+  },
+  "D:\\Projetos\\FlowZapPro\\src\\types\\opus-recorder.d.ts": {
+    "mtime": 1783014369.1978705,
+    "ast_hash": "82e6bc48cbc91085eea2ea634e87d7ff",
+    "semantic_hash": "82e6bc48cbc91085eea2ea634e87d7ff"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\001_initial_schema.sql": {
+    "mtime": 1783014369.1988704,
+    "ast_hash": "7770629c2bf1b3c8cf0db70e2882b361",
+    "semantic_hash": "7770629c2bf1b3c8cf0db70e2882b361"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\002_pipelines_enhancements.sql": {
+    "mtime": 1783014369.1988704,
+    "ast_hash": "f913afc3950ddd0337fc7adf051a7317",
+    "semantic_hash": "f913afc3950ddd0337fc7adf051a7317"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\003_broadcast_recipient_wamid.sql": {
+    "mtime": 1783014369.1988704,
+    "ast_hash": "495b754f0341cf75835c89c6c1ccf30e",
+    "semantic_hash": "495b754f0341cf75835c89c6c1ccf30e"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\004_contact_delete_set_null.sql": {
+    "mtime": 1783014369.1988704,
+    "ast_hash": "30a990be0a6fef868027bae2078c2920",
+    "semantic_hash": "30a990be0a6fef868027bae2078c2920"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\005_broadcast_counts_incremental.sql": {
+    "mtime": 1783014369.199978,
+    "ast_hash": "67d12d36250178baee27a716d862f1c4",
+    "semantic_hash": "67d12d36250178baee27a716d862f1c4"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\006_automations.sql": {
+    "mtime": 1783014369.199978,
+    "ast_hash": "2c875d2827d392b6c23c289e3235eaf8",
+    "semantic_hash": "2c875d2827d392b6c23c289e3235eaf8"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\007_automations_increment_counter.sql": {
+    "mtime": 1783014369.199978,
+    "ast_hash": "af41718981c9e3ea445e73c8793ae8c1",
+    "semantic_hash": "af41718981c9e3ea445e73c8793ae8c1"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\008_profile_avatars_storage.sql": {
+    "mtime": 1783014369.199978,
+    "ast_hash": "501b396733e0c898a39b2083068cf76c",
+    "semantic_hash": "501b396733e0c898a39b2083068cf76c"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\009_message_actions.sql": {
+    "mtime": 1783014369.199978,
+    "ast_hash": "8fdf7b387abdc6bb0641605a307fad79",
+    "semantic_hash": "8fdf7b387abdc6bb0641605a307fad79"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\010_flows.sql": {
+    "mtime": 1783014369.2009864,
+    "ast_hash": "1d5c7fc751b62cd2646dca5c4e1d2fad",
+    "semantic_hash": "1d5c7fc751b62cd2646dca5c4e1d2fad"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\011_profile_beta_features.sql": {
+    "mtime": 1783014369.2009864,
+    "ast_hash": "dfc5acc78dd3578555e7350d01f74bd1",
+    "semantic_hash": "dfc5acc78dd3578555e7350d01f74bd1"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\012_flows_increment_counter.sql": {
+    "mtime": 1783014369.2009864,
+    "ast_hash": "17685d272693fa19ef5c5d537771a22c",
+    "semantic_hash": "17685d272693fa19ef5c5d537771a22c"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\013_whatsapp_config_phone_number_id_unique.sql": {
+    "mtime": 1783014369.2009864,
+    "ast_hash": "9d71a72614b2e43797bbacb67e66ee78",
+    "semantic_hash": "9d71a72614b2e43797bbacb67e66ee78"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\014_message_templates_meta_integration.sql": {
+    "mtime": 1783014369.2009864,
+    "ast_hash": "64eeed8f6d6d3da1225245c7dd826ded",
+    "semantic_hash": "64eeed8f6d6d3da1225245c7dd826ded"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\015_whatsapp_config_registration.sql": {
+    "mtime": 1783014369.2019851,
+    "ast_hash": "5fcb45526f869cff4c97654a5a93c131",
+    "semantic_hash": "5fcb45526f869cff4c97654a5a93c131"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\016_flow_media.sql": {
+    "mtime": 1783014369.2019851,
+    "ast_hash": "4b2a532be1dc49afb3be98981446cc6f",
+    "semantic_hash": "4b2a532be1dc49afb3be98981446cc6f"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\017_account_sharing.sql": {
+    "mtime": 1783014369.2024913,
+    "ast_hash": "23909e0105e0e0ff7779fd9c3b9c433c",
+    "semantic_hash": "23909e0105e0e0ff7779fd9c3b9c433c"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\018_account_member_rpcs.sql": {
+    "mtime": 1783014369.2024913,
+    "ast_hash": "ca91975f106554ca231580540083dfd2",
+    "semantic_hash": "ca91975f106554ca231580540083dfd2"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\019_invitation_rpcs.sql": {
+    "mtime": 1783014369.2024913,
+    "ast_hash": "922413f9640b83ffb4178b4f4c93cac4",
+    "semantic_hash": "922413f9640b83ffb4178b4f4c93cac4"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\020_account_sharing_followups.sql": {
+    "mtime": 1783014369.2024913,
+    "ast_hash": "10a8960df0dbe46c247bbcb33904202d",
+    "semantic_hash": "10a8960df0dbe46c247bbcb33904202d"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\021_account_default_currency.sql": {
+    "mtime": 1783014369.2024913,
+    "ast_hash": "7e4ded45ede80b733c875339fe77e266",
+    "semantic_hash": "7e4ded45ede80b733c875339fe77e266"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\022_contact_phone_dedup.sql": {
+    "mtime": 1783014369.2034998,
+    "ast_hash": "c77d336ba307cf58cbc8dddc95596c4a",
+    "semantic_hash": "c77d336ba307cf58cbc8dddc95596c4a"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\023_chat_media.sql": {
+    "mtime": 1783014369.2034998,
+    "ast_hash": "e3c0f2ada95b03a0ef13e7111d32b728",
+    "semantic_hash": "e3c0f2ada95b03a0ef13e7111d32b728"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\024_member_presence.sql": {
+    "mtime": 1783014369.2034998,
+    "ast_hash": "30eb34a00b536818598bbdca8482b076",
+    "semantic_hash": "30eb34a00b536818598bbdca8482b076"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\025_filter_contacts_by_tags.sql": {
+    "mtime": 1783014369.2034998,
+    "ast_hash": "561b2bb0bb055b9ab90ae08aaadc4356",
+    "semantic_hash": "561b2bb0bb055b9ab90ae08aaadc4356"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\026_api_keys.sql": {
+    "mtime": 1783014369.2034998,
+    "ast_hash": "c44033343c1449cbb38433719e71825f",
+    "semantic_hash": "c44033343c1449cbb38433719e71825f"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\027_notifications.sql": {
+    "mtime": 1783014369.2045062,
+    "ast_hash": "49231b4dbba45020c2153a0955c10125",
+    "semantic_hash": "49231b4dbba45020c2153a0955c10125"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\028_webhook_endpoints.sql": {
+    "mtime": 1783014369.2045062,
+    "ast_hash": "666f68c82af56d1c6bf6cc9e66930d37",
+    "semantic_hash": "666f68c82af56d1c6bf6cc9e66930d37"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\029_ai_reply.sql": {
+    "mtime": 1783014369.2050183,
+    "ast_hash": "887462afa1e848abdf9120a2ba08d8d7",
+    "semantic_hash": "887462afa1e848abdf9120a2ba08d8d7"
+  },
+  "D:\\Projetos\\FlowZapPro\\supabase\\migrations\\030_ai_knowledge.sql": {
+    "mtime": 1783014369.2050183,
+    "ast_hash": "6e191b565484c5258b99fadfa02109aa",
+    "semantic_hash": "6e191b565484c5258b99fadfa02109aa"
+  },
+  "D:\\Projetos\\FlowZapPro\\tsconfig.json": {
+    "mtime": 1783014369.2050183,
+    "ast_hash": "0a2f4ed9289b65cd3feb4fb4ab3a4fcd",
+    "semantic_hash": "0a2f4ed9289b65cd3feb4fb4ab3a4fcd"
+  },
+  "D:\\Projetos\\FlowZapPro\\vitest.config.ts": {
+    "mtime": 1783014369.2050183,
+    "ast_hash": "4b9afbea81dc1f2513001a5d8b62660f",
+    "semantic_hash": "4b9afbea81dc1f2513001a5d8b62660f"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\CODE_OF_CONDUCT.md": {
+    "mtime": 1783014369.0751634,
+    "ast_hash": "149ea6063842660bb073553f578da1b3",
+    "semantic_hash": "149ea6063842660bb073553f578da1b3"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\ISSUE_TEMPLATE\\bug_report.yml": {
+    "mtime": 1783014369.0751634,
+    "ast_hash": "832b1e436ce7b8c0390d886d6082619d",
+    "semantic_hash": "832b1e436ce7b8c0390d886d6082619d"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\ISSUE_TEMPLATE\\config.yml": {
+    "mtime": 1783014369.0761597,
+    "ast_hash": "00a6120d06ec98bf399bae63f98a5308",
+    "semantic_hash": "00a6120d06ec98bf399bae63f98a5308"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\ISSUE_TEMPLATE\\feature_request.yml": {
+    "mtime": 1783014369.0761597,
+    "ast_hash": "443412da3f76634615d7f7f9f4473747",
+    "semantic_hash": "443412da3f76634615d7f7f9f4473747"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\SECURITY.md": {
+    "mtime": 1783014369.0761597,
+    "ast_hash": "2b0a802d76c3546bb3f3e4f73bd64764",
+    "semantic_hash": "2b0a802d76c3546bb3f3e4f73bd64764"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\dependabot.yml": {
+    "mtime": 1783014369.0771594,
+    "ast_hash": "52b634d9db09fde45c160020b4fdd899",
+    "semantic_hash": "52b634d9db09fde45c160020b4fdd899"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\pull_request_template.md": {
+    "mtime": 1783014369.0781593,
+    "ast_hash": "103008735a03954c0f9d0481d8d8b902",
+    "semantic_hash": "103008735a03954c0f9d0481d8d8b902"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\workflows\\ci.yml": {
+    "mtime": 1783014369.0781593,
+    "ast_hash": "01861694cf2f7b0a18d6ca3465f11983",
+    "semantic_hash": "01861694cf2f7b0a18d6ca3465f11983"
+  },
+  "D:\\Projetos\\FlowZapPro\\AGENTS.md": {
+    "mtime": 1783014369.0791597,
+    "ast_hash": "9346a4897ff955555ddedb7bebf77adb",
+    "semantic_hash": "9346a4897ff955555ddedb7bebf77adb"
+  },
+  "D:\\Projetos\\FlowZapPro\\CHANGELOG.md": {
+    "mtime": 1783014369.080162,
+    "ast_hash": "05c7bcbe00a19db7618f4581a35a290d",
+    "semantic_hash": "05c7bcbe00a19db7618f4581a35a290d"
+  },
+  "D:\\Projetos\\FlowZapPro\\CLAUDE.md": {
+    "mtime": 1783014369.080162,
+    "ast_hash": "771faa62feb60b7de901a397aebb29b0",
+    "semantic_hash": "771faa62feb60b7de901a397aebb29b0"
+  },
+  "D:\\Projetos\\FlowZapPro\\CONTRIBUTING.md": {
+    "mtime": 1783014369.0812237,
+    "ast_hash": "ba9be3e807bdac5064ff926afe3f1015",
+    "semantic_hash": "ba9be3e807bdac5064ff926afe3f1015"
+  },
+  "D:\\Projetos\\FlowZapPro\\README.md": {
+    "mtime": 1783014369.0812237,
+    "ast_hash": "8963ebae3e94fe128dc509b49a22c188",
+    "semantic_hash": "8963ebae3e94fe128dc509b49a22c188"
+  },
+  "D:\\Projetos\\FlowZapPro\\docs\\public-api.md": {
+    "mtime": 1783014369.0822253,
+    "ast_hash": "c2e2be2fe740828e5de1715e9ace4b89",
+    "semantic_hash": "c2e2be2fe740828e5de1715e9ace4b89"
+  },
+  "D:\\Projetos\\FlowZapPro\\.github\\assets\\hostinger-deploy.png": {
+    "mtime": 1783014369.0771594,
+    "ast_hash": "c46dfef3e1484f1329e8af3f29ea1a52",
+    "semantic_hash": "c46dfef3e1484f1329e8af3f29ea1a52"
+  },
+  "D:\\Projetos\\FlowZapPro\\public\\file.svg": {
+    "mtime": 1783014369.0872252,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "D:\\Projetos\\FlowZapPro\\public\\globe.svg": {
+    "mtime": 1783014369.0872252,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "D:\\Projetos\\FlowZapPro\\public\\inbox-doodle.svg": {
+    "mtime": 1783014369.0872252,
+    "ast_hash": "84d257852da7473dd4dd8a1be5b1381d",
+    "semantic_hash": "84d257852da7473dd4dd8a1be5b1381d"
+  },
+  "D:\\Projetos\\FlowZapPro\\public\\next.svg": {
+    "mtime": 1783014369.0882225,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "D:\\Projetos\\FlowZapPro\\public\\vercel.svg": {
+    "mtime": 1783014369.09073,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "D:\\Projetos\\FlowZapPro\\public\\window.svg": {
+    "mtime": 1783014369.09073,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}
